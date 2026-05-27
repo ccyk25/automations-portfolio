@@ -1,0 +1,11 @@
+source-workflows/
+*.json.bak
+.env
+.env.*
+credentials/
+secrets/
+*.pem
+*.key
+gigs/leads.csv          # contains prospect PII
+.claude/
+node_modules/
